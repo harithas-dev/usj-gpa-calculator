@@ -1,0 +1,72 @@
+body{
+    background: linear-gradient(135deg,#4f46e5,#06b6d4);
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.card{
+    border-radius: 20px;
+    border: none;
+    background: white;
+}
+
+h2{
+    font-weight: bold;
+    color: #1e293b;
+}
+
+.table th{
+    background: #4f46e5;
+    color: white;
+    text-align: center;
+}
+
+.table td{
+    text-align: center;
+    vertical-align: middle;
+}
+
+.btn-primary{
+    background: #2563eb;
+    border: none;
+}
+
+.btn-primary:hover{
+    background: #1d4ed8;
+}
+
+.btn-success{
+    background: #16a34a;
+    border: none;
+}
+
+.btn-success:hover{
+    background: #15803d;
+}
+
+.btn-danger{
+    background: #dc2626;
+    border: none;
+}
+
+.btn-danger:hover{
+    background: #b91c1c;
+}
+
+select,
+input{
+    border-radius: 10px !important;
+}
+
+#gpaResult{
+    color: #16a34a;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.gpa-box{
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
